@@ -64,7 +64,7 @@ export default function WhatsappFloating() {
 
       {/* WhatsApp Icon */}
       <a
-        href="https://wa.me/+923361809809"
+        href="https://wa.me/+923127535049"
         target="_blank"
         rel="noreferrer"
         className="flex h-12 w-12 lg:h-24 lg:w-24 items-center justify-center rounded-full bg-emerald-500 shadow-[0_0_20px_rgba(52,211,153,0.8)] hover:shadow-[0_0_30px_rgba(52,211,153,1)] transition cursor-pointer">
