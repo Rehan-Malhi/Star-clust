@@ -111,11 +111,11 @@ export default function FooterProsixStyle() {
                 <div className="space-y-4 text-[13px] text-white/70">
                   <div className="flex hover:text-red-300 items-start gap-3">
                     <FaPhoneAlt className="mt-[2px] h-4 w-4 text-white/60" />
-                    <Link href="wa.me/923036835366">+92 302 6683811</Link>
+                    <Link href="wa.me/923127535049">+92 312 7535049</Link>
                   </div>
                   <div className="flex hover:text-red-300 items-start gap-3">
                     <FaEnvelope className="mt-[2px] h-4 w-4 text-white/60" />
-                    <Link href={"/"}>business@malhiexports.com</Link>
+                    <Link href={"/"}>starclusterindustries@gmail.com</Link>
                   </div>
                   <div className="flex hover:text-red-300 items-start gap-3">
                     <FaMapMarkerAlt className="mt-[2px] h-4 w-4 text-white/60" />
@@ -223,7 +223,7 @@ export default function FooterProsixStyle() {
         <div className="mt-10 border-t border-white/10 pt-6">
           <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
             <div className="text-xs text-white/50">
-              Copyright © 2009 - {new Date().getFullYear()}. All Rights Reserved
+              Copyright © 2026 - {new Date().getFullYear()}. All Rights Reserved
             </div>
 
             <div className="flex items-center gap-4 text-white/60">

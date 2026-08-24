@@ -157,7 +157,7 @@ export default function Hero() {
             href={"/inquiry"}
               className="inline-flex items-center gap-2 rounded-full px-[1.9rem] py-3 text-[0.95rem] font-semibold uppercase tracking-[0.14em] text-white shadow-[0_12px_30px_rgba(8,47,73,0.7)] transition [transition-property:transform,box-shadow,background,color,border-color] duration-150 bg-red-800 cursor-pointer hover:-translate-y-[1px]  max-[480px]:justify-center"
             >
-              Star Order
+              Star Orders
             </Link>
 
             <Link href={"/products"} className="hidden sm:inline-flex cursor-pointer items-center gap-2 rounded-full px-[1.9rem] py-3 text-[0.95rem] font-semibold uppercase tracking-[0.14em] text-gray-600 border border-slate-400/60 bg-black transition [transition-property:transform,box-shadow,background,color,border-color] duration-150 hover:-translate-y-[1px] hover:border-gray-600 hover:text-white hover:shadow-[0_18px_40px_rgba(8,47,73,0.9)] hover:bg-gray-600">

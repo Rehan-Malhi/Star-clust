@@ -159,7 +159,7 @@ export default function Navbar() {
             </Link>
             {/* Added Malhi Exports Title */}
             <span className="hidden sm:block text-white font-light text-xl tracking-wide">
-              Malhi exports
+              Star Cluster Industries
             </span>
           </div>
 

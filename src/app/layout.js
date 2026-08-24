@@ -26,7 +26,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Malhi Exports | Reliable quality Garment, Sportswear Manufacturers & Fast shipping",
+  title: "StarCluster Industries | Reliable quality Garment, Sportswear Manufacturers & Fast shipping",
   description: "Best Sportswear Manufacturers in Pakistan",
 };
 
